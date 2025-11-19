@@ -1,0 +1,5 @@
+{
+  "name": "Datamosh Glitch Studio",
+  "description": "An interactive generative art tool using WebGL to simulate datamoshing, melting, and pixel sorting effects on uploaded images.",
+  "requestFramePermissions": []
+}
